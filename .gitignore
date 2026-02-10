@@ -1,0 +1,67 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dependencies (node_modules, dist, dist-ssr above)
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/install-state.gz
+.pnpm-store
+
+# Build and cache
+build
+out
+.cache
+.parcel-cache
+.vite
+.turbo
+*.tsbuildinfo
+.next
+.nuxt
+.output
+
+# Testing and coverage
+coverage
+.nyc_output
+*.lcov
+
+# OS and misc
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.stackdump
+
+# Optional: local data / uploads (uncomment if needed)
+# uploads/
+pdfs/
